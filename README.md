@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ibrahim Binnafisah
 
-<!--
-**wqb5/wqb5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Senior Computer Science Student at King Saud University  
+💡 Interested in Data Science, Machine Learning & Applied AI  
+📊 Building end-to-end ML projects and data-driven solutions  
 
-Here are some ideas to get you started:
+## 🔍 Featured Projects
+- 🚗 Used Car Price Prediction (Regression & Classification)
+- 📧 Spam Detection using Naïve Bayes (NLP)
+- 🌐 Personal Portfolio Website
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+Python | Pandas | NumPy | Scikit-learn | SQL | Git
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/ibrahim-binnafisah-93549428b/
+- Portfolio: https://mribrahim.me/
